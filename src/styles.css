@@ -1,0 +1,52 @@
+/* Background */
+body {
+  background-color:darkblue;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  border-radius: 0 0 12px 12px;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Summary Text */
+.card h2 {
+  font-weight: bold;
+}
+
+/* Table */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Search Box */
+input.form-control {
+  border-radius: 8px;
+}
+
+/* Role Switch */
+select.form-select {
+  border-radius: 8px;
+  width: 200px;
+}
+
+/* Insights */
+.card p {
+  font-size: 15px;
+}
+
+/* Spacing */
+.container {
+  max-width: 1200px;
+}
